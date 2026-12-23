@@ -3,7 +3,7 @@
 
 MeetUp+ is a web-based platform designed to help people discover social activities and find suitable companions who share similar interests and preferences. It aims to make it easier for individuals to connect and participate in activities such as hiking, concerts, movies, gaming, sports, café visits, and cultural events.
 
-The platform is planned to support large events, group meetups, and one-to-one activity matching.
+The platform will support large events, group meetups, and one-to-one activity matching.
 
 ## Project Objectives
 
@@ -12,18 +12,7 @@ The platform is planned to support large events, group meetups, and one-to-one a
 - Support large events, group meetups, and one-to-one activity matching.
 - Recommend suitable companions based on shared interests and preferences.
 - Provide communication and safety features for user interaction.
-
-## Planned Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| React.js | Frontend development |
-| Node.js | Backend runtime |
-| Express.js | Backend framework and API development |
-| MySQL | Database management |
-| JavaScript | Main programming language |
-| Git and GitHub | Version control |
-| Figma | UI/UX design |
+- Create a simple and user-friendly interface.
 
 ## Planned Features
 
@@ -35,6 +24,19 @@ The platform is planned to support large events, group meetups, and one-to-one a
 - Messaging and notifications.
 - User reporting and blocking.
 - Administrative management.
+
+## Planned Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Node.js | Backend runtime |
+| Express.js | Backend framework and API development |
+| MySQL | Database management |
+| JavaScript | Main programming language |
+| HTML and CSS | Structure and styling |
+| Git and GitHub | Version control |
+| Figma | UI/UX design |
 
 ## Project Structure
 
@@ -70,11 +72,11 @@ MeetUp-Plus/
 
 ## Development Methodology
 
-The project is planned to follow the Agile Scrum methodology. Development will be organised into stages, allowing features to be implemented, tested, and improved throughout the project.
+The project will follow the Agile Scrum methodology. Development will be organised into stages, allowing features to be implemented, tested, and improved throughout the project.
 
 ## Project Status
 
-**Initial setup / planning stage.** Features and technologies may be refined as development progresses.
+**Planning and initial development stage.** Features and technologies may be refined as development progresses.
 
 ## Academic Project
 
