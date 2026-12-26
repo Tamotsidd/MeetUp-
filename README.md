@@ -38,6 +38,12 @@ The platform will support large events, group meetups, and one-to-one activity m
 | Git and GitHub | Version control |
 | Figma | UI/UX design |
 
+## UI/UX Design
+
+The user interface of MeetUp+ is designed using Figma.
+
+- View Figma Design - https://www.figma.com/design/EwHAEIO7QyA8Fsl843OnBK/MeetUp--UI-Design?node-id=0-1&t=oJfNoNOEd4LGcVaA-1
+
 ## Project Structure
 
 ```text
