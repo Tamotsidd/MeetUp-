@@ -61,7 +61,7 @@ MeetUp-Plus/
 │       ├── styles/
 │       ├── App.jsx
 │       └── main.jsx
-├── server/                 # Node.js and Express backend
+├── server/                 # Node.js backend
 │   ├── config/
 │   ├── controllers/
 │   ├── middleware/
